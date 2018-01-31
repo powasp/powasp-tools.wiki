@@ -1,5 +1,5 @@
-* [Home](/)
+* [[Home|Home]]
 * **Documentation**
-  * [install.sh](wiki/install.sh)
-  * [docker-setup.sh](wiki/docker‐setup.sh)
-  * [.bashrc](wiki/.bashrc)
+  * [[install.sh|install.sh]]
+  * [[docker-setup.sh|docker‐setup.sh]]
+  * [[.bashrc|.bashrc]]
