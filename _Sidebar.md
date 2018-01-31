@@ -1,3 +1,3 @@
-* [Home](wiki)
+* [Home](/)
 * Documentation
   * [.bashrc](wiki/.bashrc)
